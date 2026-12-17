@@ -1,0 +1,100 @@
+[
+    {
+        "title": "Food",
+        "amount": 150.0,
+        "category": "personal"
+    },
+    {
+        "title": "food",
+        "amount": 150.0,
+        "category": "personal"
+    },
+    {
+        "title": "food",
+        "amount": 150.0,
+        "category": "personal"
+    },
+    {
+        "title": "food",
+        "amount": 500.0,
+        "category": "food"
+    },
+    {
+        "title": "bus",
+        "amount": 300.0,
+        "category": "travel"
+    },
+    {
+        "title": "clothes",
+        "amount": 200.0,
+        "category": "shopping"
+    },
+    {
+        "title": "food",
+        "amount": 150.0,
+        "category": "personal"
+    },
+    {
+        "title": "bus",
+        "amount": 100.0,
+        "category": "travel"
+    },
+    {
+        "title": "food",
+        "amount": 150.0,
+        "category": "personal"
+    },
+    {
+        "title": "bus",
+        "amount": 100.0,
+        "category": "travel"
+    },
+    {
+        "title": "food",
+        "amount": 500.0,
+        "category": "food"
+    },
+    {
+        "title": "bus",
+        "amount": 300.0,
+        "category": "travel"
+    },
+    {
+        "title": "clothes",
+        "amount": 200.0,
+        "category": "shopping"
+    },
+    {
+        "title": "food",
+        "amount": 200.0,
+        "category": "food"
+    },
+    {
+        "title": "bus",
+        "amount": 100.0,
+        "category": "travel"
+    },
+    {
+        "title": "clothes",
+        "amount": 200.0,
+        "category": "shopping"
+    },
+    {
+        "title": "food",
+        "amount": 150.0,
+        "category": "personal",
+        "date": "2026-12-17"
+    },
+    {
+        "title": "bus",
+        "amount": 100.0,
+        "category": "travel",
+        "date": "2026-12-17"
+    },
+    {
+        "title": "shopping",
+        "amount": 500.0,
+        "category": "personal",
+        "date": "2026-12-17"
+    }
+]
